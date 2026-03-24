@@ -1,0 +1,124 @@
+body {
+  background: linear-gradient(to right, #1f2430, #232a3a);
+}
+
+.d1 {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.text1 {
+  color: white;
+  font-size: 25px;
+  font-family: "Arial", sans-serif;
+  text-align: justify;
+  margin-left: 600px;
+  margin-right: 600px;
+  margin-top: 20px;
+}
+
+.img2 {
+  text-align: center;
+  margin-top: 60px;
+  border: solid 4px purple;
+}
+
+.btn1 {
+  text-align: center;
+  width: 10%;
+  height: 50px;
+  margin-top: 30px;
+  border-radius: 20px;
+  background: linear-gradient(to right, #1f2430, #232a3a);
+  color: white;
+  border: solid 3px white;
+}
+.text2 {
+  color: white;
+  font-size: 40px;
+  font-family: "Arial", sans-serif;
+  text-align: justify;
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-top: 5%;
+}
+.img4 {
+  margin-top: 10%;
+}
+.img3 {
+  margin-top: 10%;
+  margin-bottom: 5%;
+}
+/*--------------------------------------------sessão 3--------------------------------------------*/
+
+.s4 img{
+    text-align: center;
+   align-items: center;
+    margin-top: 15%;
+
+}
+
+.S4Texto{
+    text-align: center;
+     color: white;
+       font-size: 40px;
+       font-family: 'Arial', sans-serif;
+       text-align: justify;
+       margin-left: 10px;
+       margin-right:10px;
+       margin-top: 5%;
+       margin-bottom: 10%;
+}
+
+/* Section 4 */
+
+.expancoes {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+
+  align-items: center;
+  gap: 80px;
+
+  padding-top: 80px;
+
+  & > img {
+    width: 40%;
+  }
+
+  .container_images {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+
+    align-items: center;
+    justify-items: center;
+    align-content: center;
+    justify-content: center;
+
+    column-gap: 160px;
+    row-gap: 48px;
+
+    margin-bottom: 80px;
+
+    & img:nth-child(1),
+    & img:nth-child(2),
+    & img:nth-child(3) {
+        grid-column: span 2;
+    }
+
+    & img:nth-child(4),
+    & img:nth-child(5) {
+        grid-column: span 3;
+    }
+  }
+
+  & p {
+    font-size: 2.5rem;
+    line-height: 3rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    text-align: justify;
+    width: 95%;
+    height: 100dvh;
+  }
+}
